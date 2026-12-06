@@ -1,4 +1,4 @@
 date=2026-12-06
-seq=255
-ts=1796561709
-scope=export
+seq=256
+ts=1796561712
+scope=ultrasonic-log
